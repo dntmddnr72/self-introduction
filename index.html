@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>자기소개서</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: #eceeed;
+    color: #1b1f1e;
+    font-family: "Pretendard", "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+    font-size: 16px;
+    line-height: 1.75;
+    word-break: keep-all;
+    overflow-wrap: break-word;
+  }
+  main { max-width: 860px; margin: 40px auto; padding: 56px 48px; background: #fff; }
+  h1 { margin: 0 0 32px; text-align: center; font-size: 34px; line-height: 1.3; }
+  table {
+    width: 100%;
+    margin-bottom: 28px;
+    border-collapse: collapse;
+    table-layout: fixed;
+    border-top: 2px solid #1b1f1e;
+    border-bottom: 2px solid #1b1f1e;
+  }
+  caption { padding-bottom: 8px; text-align: left; font-size: 18px; font-weight: 700; }
+  th, td { padding: 10px 14px; border: 1px solid #a9b1ae; vertical-align: middle; }
+  th { background: #e9efec; font-weight: 700; text-align: center; }
+  tr > :first-child { border-left: 0; }
+  tr > :last-child { border-right: 0; }
+  .label { width: 17%; }
+  .photo { width: 18%; text-align: center; color: #5b6462; }
+  .essay td { height: 150px; padding: 16px 18px; vertical-align: top; }
+  .essay p { margin: 0 0 10px; }
+  .essay p:last-child { margin-bottom: 0; }
+  a { color: #17624e; }
+  /* 아직 채우지 않은 칸. 내용을 쓴 뒤 <mark> 태그를 지우세요. */
+  mark { padding: 1px 5px; background: #fff1c2; color: #5e4700; }
+  .sign { text-align: center; }
+  .sign p { margin: 0 0 8px; }
+  @media (max-width: 640px) {
+    body { font-size: 15px; }
+    main { margin: 0; padding: 28px 14px; }
+    h1 { font-size: 28px; }
+    th, td { padding: 8px; }
+    .label { width: 22%; }
+    .info, .info tbody { display: block; }
+    .info tr { display: grid; grid-template-columns: 22% 1fr; }
+    .info th, .info td { border-width: 0 0 1px; }
+    .info caption { display: block; }
+    .info .label { width: auto; }
+    .info .photo { grid-column: 1 / -1; width: auto; padding: 32px 8px; }
+  }
+  @media print {
+    @page { size: A4; margin: 15mm; }
+    body { background: #fff; font-size: 10.5pt; }
+    main { max-width: none; margin: 0; padding: 0; }
+    th, mark { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    tr, .sign { break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>자기소개서</h1>
+
+  <table class="info">
+    <caption>인적 사항</caption>
+    <tbody>
+      <tr>
+        <td class="photo" rowspan="4">사진</td>
+        <th class="label" scope="row">이름</th>
+        <td><mark>이름</mark></td>
+        <th class="label" scope="row">생년월일</th>
+        <td><mark>생년월일</mark></td>
+      </tr>
+      <tr>
+        <th scope="row">지원 회사</th>
+        <td><mark>지원 회사</mark></td>
+        <th scope="row">지원 직무</th>
+        <td><mark>지원 직무</mark></td>
+      </tr>
+      <tr>
+        <th scope="row">전화</th>
+        <td><mark>전화번호</mark></td>
+        <th scope="row">GitHub</th>
+        <td><a href="https://github.com/dntmddnr72">dntmddnr72</a></td>
+      </tr>
+      <tr>
+        <th scope="row">이메일</th>
+        <td colspan="3"><mark>이메일 주소</mark></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <table>
+    <caption>학력 및 경력</caption>
+    <thead>
+      <tr>
+        <th scope="col" style="width:27%">기간</th>
+        <th scope="col">학교 / 회사</th>
+        <th scope="col">전공 / 담당 업무</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td><mark>기간</mark></td><td><mark>학교 이름</mark></td><td><mark>전공</mark></td></tr>
+      <tr><td><mark>기간</mark></td><td><mark>회사 또는 프로젝트</mark></td><td><mark>담당 업무</mark></td></tr>
+      <tr><td><mark>기간</mark></td><td><mark>회사 또는 프로젝트</mark></td><td><mark>담당 업무</mark></td></tr>
+    </tbody>
+  </table>
+
+  <table class="essay">
+    <caption>자기소개</caption>
+    <tbody>
+      <tr>
+        <th class="label" scope="row">지원 동기</th>
+        <td>
+          <p>제가 관심을 갖게 된 계기는 <mark>제품, 서비스, 기사 등 구체적인 계기</mark>입니다.</p>
+          <p>특히 <mark>회사의 사업이나 방향 중 공감한 점</mark> 때문에 지원하게 되었습니다.</p>
+        </td>
+      </tr>
+      <tr>
+        <th scope="row">성장 과정</th>
+        <td>
+          <p><mark>가치관이나 진로에 영향을 준 경험 한 가지</mark></p>
+          <p>이 경험은 <mark>이후 달라진 행동이나 선택</mark>으로 이어졌습니다.</p>
+        </td>
+      </tr>
+      <tr>
+        <th scope="row">성격의 장단점</th>
+        <td>
+          <p>장점: <mark>장점과 그것이 드러난 실제 사례</mark></p>
+          <p>단점: <mark>단점과 보완하기 위해 실천하는 방법</mark></p>
+        </td>
+      </tr>
+      <tr>
+        <th scope="row">직무 역량과 경험</th>
+        <td>
+          <p>역할: <mark>프로젝트 또는 업무에서 맡은 역할</mark></p>
+          <p>한 일: <mark>해결해야 했던 문제와 직접 한 행동</mark></p>
+          <p>결과: <mark>수치로 나타낸 성과</mark></p>
+        </td>
+      </tr>
+      <tr>
+        <th scope="row">입사 후 포부</th>
+        <td>
+          <p>입사 후 1년: <mark>먼저 익히고 기여할 일</mark></p>
+          <p>장기 목표: <mark>3~5년 뒤 이루고 싶은 목표</mark></p>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="sign">
+    <p>위 내용은 사실과 다름이 없습니다.</p>
+    <p><mark>작성일</mark></p>
+    <p>지원자 <mark>이름</mark> (서명)</p>
+  </div>
+</main>
+</body>
+</html>
